@@ -1,0 +1,25 @@
+{
+  "name": "mcpshield-audit-lite",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Open-source CLI to audit local MCP configs (mcp.json) and SKILL.md files for prompt poisoning, exposed secrets, and SHA-256 rug-pull drift.",
+  "bin": {
+    "mcpshield-lite": "./bin/mcpshield-lite.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node test/verify_lite.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-security",
+    "skills-over-mcp",
+    "rug-pull",
+    "ai-security",
+    "claude-code",
+    "cursor"
+  ],
+  "license": "MIT"
+}
