@@ -29,8 +29,8 @@ node bin/mcpshield-lite.mjs verify ./my-project --lock mcpshield.lock.json
 | **CISO Executive HTML Report** (SOC 2 Type II / ISO 42001 / EU AI Act matrix) | - | Included |
 | Scheduled Cloud Rug-Pull Monitoring & MCP Integration | - | Apify Store Actor |
 
-- **Cloud / Scheduled Audits:** Run via Apify Store (`danlopes18/mcpshield-mcp-security-auditor`)
-- **Full CLI + Compliance Suite (Solo / Team CI / Enterprise):** Available on Gumroad (`danlopesdev.gumroad.com`)
+- **Cloud / Scheduled Audits:** Run via Apify Store ([danlopes18/mcpshield-mcp-security-auditor](https://apify.com/danlopes18/mcpshield-mcp-security-auditor))
+- **Full CLI + Compliance Suite (Solo $49 / Team CI+SOC2 $149 / Enterprise $499):** [MCPShield Audit PRO on Gumroad](https://danlopes3.gumroad.com/l/mcpshield-audit-pro)
 
 ## License
 
